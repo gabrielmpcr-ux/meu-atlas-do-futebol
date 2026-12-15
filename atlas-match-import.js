@@ -30,7 +30,7 @@ function plan(visits,batch){
    else if(candidates.length===1){
     const {g,i}=candidates[0],reverse=team(g.homeTeam)===team(incoming.awayTeam),aligned={...incoming,homeScore:reverse?incoming.awayScore:incoming.homeScore,awayScore:reverse?incoming.homeScore:incoming.awayScore};
     if(key(g)&&key(g)!==id||['homeScore','awayScore'].some(k=>score(g[k])!==null&&score(g[k])!==score(aligned[k])))status='conflicts';
-    else{const merged={...g};for(const field of ['id','homeScore','awayScore','competition','notes','sourceUrl','importSource'])if(empty(merged[field])&&!empty(aligned[field]))merged[field]=aligned[field];if(batch.normalizeCompetitionNames&&competition(merged.competition)===aligned.competition)merged.competition=aligned.competition;if(JSON.stringify(merged)!==JSON.stringify(g)){games[i]=merged;changed=true;status='updated'}else status='existing'}
+    else{const merged={...g};for(const field of ['id','homeScore','awayScore','competition','notes','sourceUrl','importSource'])if(empty(merged[field])&&!empty(aligned[field]))merged[field]=aligned[field];if(batch.enforceMatchOrder===true){for(const field of ['homeTeam','awayTeam','homeScore','awayScore'])merged[field]=incoming[field];}if(batch.normalizeCompetitionNames&&competition(merged.competition)===aligned.competition)merged.competition=aligned.competition;if(JSON.stringify(merged)!==JSON.stringify(g)){games[i]=merged;changed=true;status='updated'}else status='existing'}
    }else if(games.some(g=>!date(g.date)&&pair(g)===pair(incoming)&&String(g.date||'').includes(id.slice(0,4))))status='possible';
    else{games.push({...incoming});changed=true;status='added'}
    counts[status]++;rows.push({stadium:stadium.name,status,game:incoming});
