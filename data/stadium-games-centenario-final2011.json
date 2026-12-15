@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "id": "centenario-final-2011",
+  "normalizeCompetitionNames": true,
+  "stadiums": [
+    {
+      "key": "centenario",
+      "name": "Centenário",
+      "iso": "URY",
+      "city": "Montevidéu",
+      "aliases": [
+        "Estádio Centenário",
+        "Estadio Centenario",
+        "Centenario",
+        "Estádio Centenario"
+      ],
+      "matches": [
+        {
+          "id": "centenario-2011-06-15-penarol-santos",
+          "date": "15/06/2011",
+          "homeTeam": "Peñarol",
+          "awayTeam": "Santos",
+          "homeScore": 0,
+          "awayScore": 0,
+          "competition": "CONMEBOL Libertadores",
+          "notes": "Final da edição de 2011 — jogo de ida.\nPeñarol 0 a 0 Santos, no Estádio Centenário, em Montevidéu, Uruguai.\nPresença e dados do jogo informados pelo proprietário.",
+          "importSource": {
+            "file": "Informações fornecidas pelo proprietário",
+            "attendanceBasis": "user-confirmed",
+            "edition": 2011
+          }
+        }
+      ]
+    }
+  ]
+}
