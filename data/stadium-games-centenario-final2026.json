@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "id": "centenario-final-2026",
+  "normalizeCompetitionNames": true,
+  "stadiums": [
+    {
+      "key": "centenario",
+      "name": "Centenário",
+      "iso": "URY",
+      "city": "Montevidéu",
+      "aliases": [
+        "Estádio Centenário",
+        "Estadio Centenario",
+        "Centenario",
+        "Estádio Centenario"
+      ],
+      "matches": [
+        {
+          "id": "centenario-2026-11-28-estudiantes-palmeiras",
+          "date": "28/11/2026",
+          "homeTeam": "Estudiantes",
+          "awayTeam": "Palmeiras",
+          "homeScore": 0,
+          "awayScore": 1,
+          "competition": "CONMEBOL Libertadores",
+          "notes": "Final — jogo único no Estádio Centenário, em Montevidéu, Uruguai.\nPalmeiras venceu por 1 a 0, com gol de Sossa, conforme relato do proprietário.\nData, confronto, placar e autoria do gol informados pelo proprietário; sem verificação em fonte externa.",
+          "importSource": {
+            "file": "Informações fornecidas pelo proprietário",
+            "attendanceBasis": "user-confirmed",
+            "edition": 2026
+          }
+        }
+      ]
+    }
+  ]
+}
